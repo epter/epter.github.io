@@ -13,3 +13,7 @@ export const ADSENSE_CLIENT_ID = '';
 
 // Google Analytics 4 측정 ID (예: 'G-XXXXXXXXXX')
 export const GA_MEASUREMENT_ID = '';
+
+// 검색엔진 소유권 인증 메타태그 content 값 (비워두면 렌더링되지 않습니다)
+export const GOOGLE_SITE_VERIFICATION = '';
+export const NAVER_SITE_VERIFICATION = '';
