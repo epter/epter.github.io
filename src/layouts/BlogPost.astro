@@ -54,6 +54,12 @@ const { title, description, pubDate, updatedDate, heroImage, category, tags } = 
 				color: rgb(var(--gray-dark));
 				font-size: 0.85rem;
 				font-weight: 700;
+				text-decoration: none;
+				transition: 0.15s ease;
+			}
+			.category-badge:hover {
+				background: var(--accent);
+				color: #fff;
 			}
 			.date {
 				margin-top: 0.5em;
@@ -91,7 +97,11 @@ const { title, description, pubDate, updatedDate, heroImage, category, tags } = 
 				</div>
 				<div class="prose">
 					<div class="title">
-						{category && <span class="category-badge">{category}</span>}
+						{category && (
+							<a href={`/blog?category=${encodeURIComponent(category)}`} class="category-badge">
+								{category}
+							</a>
+						)}
 						<div class="date">
 							<FormattedDate date={pubDate} />
 							{
