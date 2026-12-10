@@ -15,6 +15,15 @@ const today = new Date();
 		<span>·</span>
 		<a href={GITHUB_URL} target="_blank" rel="noopener noreferrer">GitHub</a>
 	</div>
+	<div class="visitor-counter" title="총 접속수">
+		<a href="https://hits.sh/epter.github.io/" target="_blank" rel="noopener noreferrer">
+			<img
+				src="https://hits.sh/epter.github.io.svg?style=flat-square&label=Visitors&color=2337ff&labelColor=343a40"
+				alt="방문자 수 카운터"
+				loading="lazy"
+			/>
+		</a>
+	</div>
 </footer>
 <style>
 	footer {
@@ -39,5 +48,24 @@ const today = new Date();
 	.footer-links a:hover {
 		color: rgb(var(--gray-dark));
 		text-decoration: underline;
+	}
+	.visitor-counter {
+		position: fixed;
+		right: 1rem;
+		bottom: 1rem;
+		z-index: 50;
+		opacity: 0.85;
+		transition: opacity 0.2s ease, transform 0.2s ease;
+		line-height: 0;
+		filter: drop-shadow(0 2px 6px rgba(0, 0, 0, 0.15));
+	}
+	.visitor-counter:hover {
+		opacity: 1;
+		transform: translateY(-1px);
+	}
+	.visitor-counter img {
+		border-radius: 4px;
+		height: 22px;
+		width: auto;
 	}
 </style>
