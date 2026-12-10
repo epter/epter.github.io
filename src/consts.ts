@@ -15,5 +15,5 @@ export const ADSENSE_CLIENT_ID = '';
 export const GA_MEASUREMENT_ID = '';
 
 // 검색엔진 소유권 인증 메타태그 content 값 (비워두면 렌더링되지 않습니다)
-export const GOOGLE_SITE_VERIFICATION = '';
+export const GOOGLE_SITE_VERIFICATION = '4eAmCodUgOeeo8QiOrDuP3cFybtso43zcbvF8w2jfA0';
 export const NAVER_SITE_VERIFICATION = '';
